@@ -1,28 +1,28 @@
 class Ttl < Formula
   desc "Modern traceroute/mtr-style TUI with hop stats and ASN/geo enrichment"
   homepage "https://github.com/lance0/ttl"
-  version "0.27.0"
+  version "0.27.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/lance0/ttl/releases/download/v#{version}/ttl-aarch64-apple-darwin.tar.gz"
-      sha256 "fdb8a523aa2a931c1a30c00fd66e7e772f5b18168875974524d664467f2214a7"
+      sha256 "2128662d4473e5f1ab0998260cedd9b1a4afab3906550d11e89052b91bd383e3"
     end
     on_intel do
       url "https://github.com/lance0/ttl/releases/download/v#{version}/ttl-x86_64-apple-darwin.tar.gz"
-      sha256 "4d5e15eabb60b5d78440a1e5c8335e8e680de1df832fd72ea7d83391c16c2518"
+      sha256 "578dbcf1e626039473c572b95a35173af0ffafa889ae07d2298a7ad5e162cedc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/lance0/ttl/releases/download/v#{version}/ttl-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "73836020caeb0737b43fa57d9716c0e7f78bce3daa7cea30d61c4391a048259a"
+      sha256 "6ca6310729cffb1dd6ddf6ee6bcf9a07ee4345b986c03194831cacdfad5c57a8"
     end
     on_arm do
       url "https://github.com/lance0/ttl/releases/download/v#{version}/ttl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "62ceb5d20f49907020ec86539e6637ceba301eebbd7686371020c66ea3df03cf"
+      sha256 "b8402790c97fce0ff5a436943adc191a5fd89e8e7c4aea30cfcfb4691792d03b"
     end
   end
 
